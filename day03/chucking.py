@@ -94,7 +94,7 @@ def calc_chunks_average_min_max(chunks: list[dict]) -> dict:
 
 
 
-chunks = build_chunks("sample.pdf")
+chunks = build_chunks("day03/sample.pdf")
 
 print("Chunks:", len(chunks))
 
@@ -103,9 +103,9 @@ for chunk in chunks[:3]:
     print("Text:", chunk['text'])
     print("-" * 80)
 
-chunks1 = build_chunks("sample.pdf", chunk_size=300, chunk_overlap=50)
-chunks2 = build_chunks("sample.pdf", chunk_size=800, chunk_overlap=150)
-chunks3 = build_chunks("sample.pdf", chunk_size=1000, chunk_overlap=200)
+chunks1 = build_chunks("day03/sample.pdf", chunk_size=300, chunk_overlap=50)
+chunks2 = build_chunks("day03/sample.pdf", chunk_size=800, chunk_overlap=150)
+chunks3 = build_chunks("day03/sample.pdf", chunk_size=1000, chunk_overlap=200)
 
 print("Chunks with different sizes and overlaps:")
 print("Chunks1 (size=300, overlap=50):", len(chunks1))
@@ -113,7 +113,7 @@ print("Chunks2 (size=800, overlap=150):", len(chunks2))
 print("Chunks3 (size=1000, overlap=200):", len(chunks3))
 
 
-with open("chunks.json", "w", encoding="utf-8") as f:
+with open("day04/chunks.json", "w", encoding="utf-8") as f:
     json.dump(chunks, f, ensure_ascii=False, indent=2)
 
 

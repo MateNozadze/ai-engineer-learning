@@ -1,0 +1,93 @@
+[
+  {
+    "document_id": "1a4d207c-1498-4cac-ac2f-9c7b4a1b771d",
+    "filename": "sample.pdf",
+    "page_number": 1,
+    "chunk_id": "chunk_0",
+    "text": "NORTHWIND CLOUD SYSTEMS • INTERNAL POLICY\nEmployee Handbook & Working Guidelines\nWorkplace schedule, time off, and onboarding basics for team members.\n1. Working Hours & Remote Work\nNorthwind Cloud operates a hybrid schedule designed to balance focused individual work with realtime team collaboration. Full-time team members may work remotely up to 3 days per week with\nteam lead approval.\nCore collaboration hours across all engineering and product teams run from 11:00 to 16:00 local time."
+  },
+  {
+    "document_id": "1a4d207c-1498-4cac-ac2f-9c7b4a1b771d",
+    "filename": "sample.pdf",
+    "page_number": 1,
+    "chunk_id": "chunk_1",
+    "text": "Outside core hours, team members manage their schedules flexibly provided sprint commitments\nand on-call duties are met.\n2. Paid Time Off & Leave\nEvery full-time employee receives 24 paid vacation days per calendar year. Unused vacation days up\nto 5 days may carry over into the first quarter of the following year.\nShort leave (up to 5 consecutive days): Submit at least 5 business days in advance through\nthe HR portal."
+  },
+  {
+    "document_id": "1a4d207c-1498-4cac-ac2f-9c7b4a1b771d",
+    "filename": "sample.pdf",
+    "page_number": 1,
+    "chunk_id": "chunk_2",
+    "text": "the HR portal.\nExtended leave (more than 5 consecutive days): Submit at least 2 weeks in advance so\nworkload coverage can be planned.\nSick leave: Notify your team lead before core hours on the first day of absence.\n3. First-Week Onboarding\nNew hires receive a company-issued laptop on their first day along with access to internal\ndocumentation and team channels. Managers assign an onboarding buddy during week one to help\nwalk through architecture overview sessions and local environment setup."
+  },
+  {
+    "document_id": "1a4d207c-1498-4cac-ac2f-9c7b4a1b771d",
+    "filename": "sample.pdf",
+    "page_number": 1,
+    "chunk_id": "chunk_3",
+    "text": "walk through architecture overview sessions and local environment setup.\nNorthwind Cloud — Employee Handbook Page 1 of 5"
+  },
+  {
+    "document_id": "1a4d207c-1498-4cac-ac2f-9c7b4a1b771d",
+    "filename": "sample.pdf",
+    "page_number": 2,
+    "chunk_id": "chunk_4",
+    "text": "Northwind Cloud — Employee Handbook Page 2 of 5"
+  },
+  {
+    "document_id": "1a4d207c-1498-4cac-ac2f-9c7b4a1b771d",
+    "filename": "sample.pdf",
+    "page_number": 3,
+    "chunk_id": "chunk_5",
+    "text": "NORTHWIND CLOUD SYSTEMS • PAGE 2\nInformation Security & Engineering Standards\nCredential hygiene, code review expectations, and incident reporting.\n4. Credentials & Secret Management\nNever commit API keys, passwords, private tokens, or customer data to Git repositories. Local\ndevelopment environments must load secrets from untracked environment files, while production\nworkloads use the central secret vault."
+  },
+  {
+    "document_id": "1a4d207c-1498-4cac-ac2f-9c7b4a1b771d",
+    "filename": "sample.pdf",
+    "page_number": 3,
+    "chunk_id": "chunk_6",
+    "text": "workloads use the central secret vault.\nIf a credential is accidentally exposed in code or logs, rotate the secret immediately and notify the\nsecurity channel within 1 hour.\n5. Pull Requests & Code Quality\nAll changes to production branches require at least one peer code review and passing automated\nchecks. Keep pull requests small, focused on a single task, and accompanied by clear verification\nnotes or test output.\nSeverity Definition Initial Response Target"
+  },
+  {
+    "document_id": "1a4d207c-1498-4cac-ac2f-9c7b4a1b771d",
+    "filename": "sample.pdf",
+    "page_number": 3,
+    "chunk_id": "chunk_7",
+    "text": "notes or test output.\nSeverity Definition Initial Response Target\nSEV-1 (Critical) Production outage or active data/security exposure Within 15 minutes\nSEV-2 (High) Major feature degradation with a temporary workaround Within 1 hour\nSEV-3 (Normal) Minor bug, UI issue, or non-urgent documentation fix Within 1 business day\nHardware Care Reminder: Damaged or lost company laptops or security keys must be reported\nto IT Support within 24 hours so access can be audited or replaced."
+  },
+  {
+    "document_id": "1a4d207c-1498-4cac-ac2f-9c7b4a1b771d",
+    "filename": "sample.pdf",
+    "page_number": 3,
+    "chunk_id": "chunk_8",
+    "text": "to IT Support within 24 hours so access can be audited or replaced.\nNorthwind Cloud — Employee Handbook Page 3 of 5"
+  },
+  {
+    "document_id": "1a4d207c-1498-4cac-ac2f-9c7b4a1b771d",
+    "filename": "sample.pdf",
+    "page_number": 4,
+    "chunk_id": "chunk_9",
+    "text": "Northwind Cloud — Employee Handbook Page 4 of 5"
+  },
+  {
+    "document_id": "1a4d207c-1498-4cac-ac2f-9c7b4a1b771d",
+    "filename": "sample.pdf",
+    "page_number": 5,
+    "chunk_id": "chunk_10",
+    "text": "NORTHWIND CLOUD SYSTEMS • PAGE 3\nEquipment, Expenses & Support Contacts\nReimbursement rules, hardware stipends, and internal help channels.\n6. Home Office & Learning Stipends\nAfter completing the 90-day probation period, full-time employees are eligible for an annual homeoffice setup stipend of $600 and a professional learning stipend of $500 for books, courses, or\nconferences.\nExpense reimbursement claims must include itemized receipts and be submitted within 30 calendar\ndays of purchase."
+  },
+  {
+    "document_id": "1a4d207c-1498-4cac-ac2f-9c7b4a1b771d",
+    "filename": "sample.pdf",
+    "page_number": 5,
+    "chunk_id": "chunk_11",
+    "text": "days of purchase.\n7. Hardware Replacement Cycle\nStandard developer laptops are eligible for routine refresh every 36 months. Battery or peripheral\nissues are handled on a case-by-case basis through IT Support.\n8. Support Channels\nIT & Hardware Support: it-support@northwindcloud.example for laptop setup, access\nrequests, and damaged gear.\nPeople & Leave Operations: people@northwindcloud.example for vacation balances,\nonboarding, and stipends."
+  },
+  {
+    "document_id": "1a4d207c-1498-4cac-ac2f-9c7b4a1b771d",
+    "filename": "sample.pdf",
+    "page_number": 5,
+    "chunk_id": "chunk_12",
+    "text": "onboarding, and stipends.\nSecurity Desk: security@northwindcloud.example for vulnerability reports and\ncredential rotation alerts.\nNorthwind Cloud — Employee Handbook Page 5 of 5"
+  }
+]
