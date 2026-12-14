@@ -10,6 +10,7 @@ def clean_text(text: str) -> str:
     text =re.sub(r"-\n", "", text)  # Remove hyphenated line breaks
     text = re.sub(r"\n{3,}", " ", text)  # Replace newlines with
     text= re.sub(r"[\t]+", " ", text)  # Replace tabs with space
+    return text.strip()
 
 def extract_pages(filename: str, content: bytes) -> list[dict]:
     if filename.lower().endswith(".pdf"):
@@ -29,7 +30,9 @@ def build_chunks(filename: str, content: bytes, chunk_size: int, overlap: int) -
     splitter = RecursiveCharacterTextSplitter(chunk_size=chunk_size, chunk_overlap=overlap)
     chunks, counter = [], 0
     for page in extract_pages(filename, content):
+        print("raw:", page["page_number"], len(page["text"]))
         text = clean_text(page["text"])
+        print("clean:", type(text), len(text) if text else 0)
         if not text:
             continue
         for piece in splitter.split_text(text):
